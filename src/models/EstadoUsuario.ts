@@ -1,0 +1,1 @@
+export type EstadoUsuario = "activo" | "inactivo";

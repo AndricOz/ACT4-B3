@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "usuarioId": 1,
+        "productoId": 2,
+        "cantidad": 45,
+        "fecha": "2026-07-17"
+    }
+]
