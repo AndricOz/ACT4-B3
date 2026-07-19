@@ -1,0 +1,1 @@
+Tres entidades, con sus CRUDS completos, esta vez lo hice como max lo pidio, incluye una nueva arquitectura, por ende usare este proyecto para todos mis futuros proyectos ya que falte el dia que se explico la nueva arquitectura
